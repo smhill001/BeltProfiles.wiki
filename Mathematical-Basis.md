@@ -1,0 +1,1 @@
+This needs to have a simple version of the mathematical basis of smoothing and discrete differentiation. But, also probably needs a link to a full explanation with symbolic math.
