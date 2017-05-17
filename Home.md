@@ -6,3 +6,4 @@ This repo contains software for automated, uniform analysis of the meridional st
 3. Even images with non-linear response can be directly compared to other non-linear and linear scaled images since the fundamental point of maximum slope should not change with response curve. *This premise needs to be validated!*
 4. Using data transformed from an image to a cylindrical map does not impede the analysis
 
+Future work includes adding more observations of Jupiter and Saturn, evaluation of a parabolic fit to maximum gradient versus the current nearest neighbor and experimentation with different smoothing boxes to isolate variations at different spatial scales.
